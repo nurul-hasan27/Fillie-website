@@ -7,7 +7,8 @@ export const SITE = {
   name: 'Fillie',
   author: 'Nurul Hasan',
   /** Your Chrome Web Store listing. Replace once the extension is published. */
-  storeUrl: 'https://chromewebstore.google.com/detail/YOUR-EXTENSION-ID',
+  // storeUrl: 'https://chromewebstore.google.com/detail/YOUR-EXTENSION-ID',
+  storeUrl: 'https://chromewebstore.google.com/detail/fillie-%E2%80%94-personal-ai-form/hdflmncobjghjejgiakjaambobkkkpaj',
   freeFillsPerWeek: 3,
   price: '$5',
   /** Rupee price: unlocks UPI, netbanking, wallets and Indian cards at checkout. Match RAZORPAY_INR_AMOUNT_MINOR on the server. */
